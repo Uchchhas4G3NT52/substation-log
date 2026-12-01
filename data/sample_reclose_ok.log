@@ -1,0 +1,7 @@
+2026-12-02 09:14:05.210 | FDR-02 | RELAY-50/51 | PICKUP   | Overcurrent Phase A (1620 A)
+2026-12-02 09:14:05.235 | FDR-02 | RELAY-50/51 | PICKUP   | Overcurrent Phase A (1640 A)
+2026-12-02 09:14:05.310 | FDR-02 | RELAY-50/51 | TRIP     | Breaker CB-02 Opened
+2026-12-02 09:14:05.350 | FDR-02 | CB-02       | STATUS   | Breaker Open Confirmed
+2026-12-02 09:14:10.350 | FDR-02 | RELAY-79    | RECLOSE  | Auto-Reclose Shot 1
+2026-12-02 09:14:10.420 | FDR-02 | CB-02       | STATUS   | Breaker Closed Confirmed
+2026-12-02 09:14:11.000 | FDR-02 | RELAY-50/51 | CLEAR    | Temporary Fault Cleared - Normal Load
