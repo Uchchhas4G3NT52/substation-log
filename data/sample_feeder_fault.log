@@ -1,1 +1,8 @@
-
+2026-12-01 14:02:11.105 | FDR-04 | RELAY-50/51 | PICKUP   | Overcurrent Phase B (1850 A)
+2026-12-01 14:02:11.120 | FDR-04 | RELAY-50/51 | PICKUP   | Overcurrent Phase B (1860 A)
+2026-12-01 14:02:11.140 | FDR-04 | RELAY-50/51 | PICKUP   | Overcurrent Phase B (1845 A)
+2026-12-01 14:02:11.210 | FDR-04 | RELAY-50/51 | TRIP     | Breaker CB-04 Opened
+2026-12-01 14:02:11.250 | FDR-04 | CB-04       | STATUS   | Breaker Open Confirmed
+2026-12-01 14:02:16.250 | FDR-04 | RELAY-79    | RECLOSE  | Auto-Reclose Shot 1
+2026-12-01 14:02:16.410 | FDR-04 | RELAY-50/51 | TRIP     | Fault Persists - Breaker Opened
+2026-12-01 14:02:16.450 | FDR-04 | RELAY-79    | LOCKOUT  | Recloser Locked Out - Manual Reset Required
